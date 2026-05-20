@@ -1,0 +1,11 @@
+customer_id,segment,recency,frequency,monetary,return_rate,ticket_count,email_open_rate,sessions_90d,case_type,recommendation
+C00106,At Risk,222.0,5.0,371.12,0.2,2.0,0.5,1.0,"High-freq, high-ticket, recent dropout",Investigate complaint root cause before offer. Personal outreach first.
+C00221,At Risk,240.0,5.0,409.86,0.2,2.0,1.0,0.0,"High-freq, high-ticket, recent dropout",Investigate complaint root cause before offer. Personal outreach first.
+C00057,Hibernating,105.0,0.0,0.0,0.0,2.0,0.0,6.0,Never purchased but actively browsing,Strong first-purchase offer (20% off). They want to buy but have barrier.
+C00214,Hibernating,284.0,0.0,0.0,0.0,0.0,0.5,9.0,Never purchased but actively browsing,Strong first-purchase offer (20% off). They want to buy but have barrier.
+C00087,Can't Lose Them,333.0,2.0,348.75,0.0,0.0,0.67,1.0,"High-spend, low-frequency — whale one-time buyer",Dedicated CS outreach + curated high-value bundle. Do not send generic campaign.
+C00167,Potential Loyalists,72.0,1.0,374.07,0.0,0.0,1.0,2.0,"High-spend, low-frequency — whale one-time buyer",Dedicated CS outreach + curated high-value bundle. Do not send generic campaign.
+C00007,Loyal Customers,74.0,3.0,392.24,0.0,2.0,1.0,0.0,Low CSAT but still purchasing — loyal but unhappy,Resolve open complaints FIRST. Then offer a surprise gift. Never discount first.
+C00018,Champions,48.0,7.0,602.61,0.0,3.0,0.0,1.0,Low CSAT but still purchasing — loyal but unhappy,Resolve open complaints FIRST. Then offer a surprise gift. Never discount first.
+C00091,Champions,21.0,6.0,383.56,0.5,0.0,0.0,5.0,Frequent buyer + high return rate — fit/quality mismatch,Personalised product recommendation email. Avoid blanket discount — may return again.
+C00174,Loyal Customers,81.0,7.0,630.98,0.43,1.0,0.33,1.0,Frequent buyer + high return rate — fit/quality mismatch,Personalised product recommendation email. Avoid blanket discount — may return again.
